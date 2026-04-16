@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="40600">
+	<ContactGeometrySet name="contactgeometryset">
+		<objects>
+            <ContactHalfSpace name="floor">
+                <socket_frame>/ground</socket_frame>
+                <orientation>0 0 -1.5707963267948966</orientation>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+            </ContactHalfSpace>
+            <ContactSphere name="CenterHeel_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.002 -0.01747676972 -0.005</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralHeel_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.035 -0.015747313 0.01</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="CenterHeel_2_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.0425 -0.01535425466 -0.005</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialHeel_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.05 -0.01496119631 -0.018</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralArch_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.09 -0.01286488514 0.02</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="CenterArch_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.1 -0.01234080735 -0</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialArch_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.11 -0.01181672956 -0.02</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralArch_2_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.14 -0.01024449618 0.026</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="CenterArch_2_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.15 -0.009720418386 0.002</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialArch_2_r">
+                <socket_frame>/bodyset/calcn_r</socket_frame>
+                <location>0.16 -0.009196340593 -0.022</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralToes_r">
+                <socket_frame>/bodyset/toes_r</socket_frame>
+                <location>0.003373017981 -0.007100029422 0.015</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialToes_r">
+                <socket_frame>/bodyset/toes_r</socket_frame>
+                <location>0.02337301798 -0.006051873836 -0.015</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="CenterHeel_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.002 -0.01747676972 0.005</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralHeel_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.035 -0.015747313 -0.01</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="CenterHeel_2_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.0425 -0.01535425466 0.005</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialHeel_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.05 -0.01496119631 0.018</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralArch_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.09 -0.01286488514 -0.02</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="CenterArch_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.1 -0.01234080735 0</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialArch_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.11 -0.01181672956 0.02</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralArch_2_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.14 -0.01024449618 -0.026</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="CenterArch_2_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.15 -0.009720418386 -0.002</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialArch_2_l">
+                <socket_frame>/bodyset/calcn_l</socket_frame>
+                <location>0.16 -0.009196340593 0.022</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="LateralToes_l">
+                <socket_frame>/bodyset/toes_l</socket_frame>
+                <location>0.003373017981 -0.007100029422 -0.015</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+            <ContactSphere name="MedialToes_l">
+                <socket_frame>/bodyset/toes_l</socket_frame>
+                <location>0.02337301798 -0.006051873836 0.015</location>
+                <Appearance>
+                    <visible>true</visible>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                        <representation>2</representation>
+                    </SurfaceProperties>
+                </Appearance>
+                <radius>0.02</radius>
+            </ContactSphere>
+		</objects>
+		<groups />
+	</ContactGeometrySet>
+</OpenSimDocument>

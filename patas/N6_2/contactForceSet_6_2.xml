@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="40600">
+	<ForceSet name="contact_force_set">
+		<objects>
+			<SmoothSphereHalfSpaceForce name="contact_heel_r">
+				<socket_sphere>/contactgeometryset/heel_r</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_lateralRearfoot_r">
+				<socket_sphere>/contactgeometryset/lateralRearfoot_r</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_lateralMidfoot_r">
+				<socket_sphere>/contactgeometryset/lateralMidfoot_r</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_medialMidfoot_r">
+				<socket_sphere>/contactgeometryset/medialMidfoot_r</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_lateralToe_r">
+				<socket_sphere>/contactgeometryset/lateralToe_r</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_medialToe_r">
+				<socket_sphere>/contactgeometryset/medialToe_r</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_heel_l">
+				<socket_sphere>/contactgeometryset/heel_l</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_lateralRearfoot_l">
+				<socket_sphere>/contactgeometryset/lateralRearfoot_l</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_lateralMidfoot_l">
+				<socket_sphere>/contactgeometryset/lateralMidfoot_l</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_medialMidfoot_l">
+				<socket_sphere>/contactgeometryset/medialMidfoot_l</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_lateralToe_l">
+				<socket_sphere>/contactgeometryset/lateralToe_l</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+			<SmoothSphereHalfSpaceForce name="contact_medialToe_l">
+				<socket_sphere>/contactgeometryset/medialToe_l</socket_sphere>
+				<socket_half_space>/contactgeometryset/floor</socket_half_space>
+				<stiffness>1170967.742</stiffness>
+				<dissipation>2</dissipation>
+				<static_friction>0.8</static_friction>
+				<dynamic_friction>0.8</dynamic_friction>
+				<viscous_friction>0.5</viscous_friction>
+				<transition_velocity>0.2</transition_velocity>
+				<hertz_smoothing>300</hertz_smoothing>
+				<hunt_crossley_smoothing>50</hunt_crossley_smoothing>
+			</SmoothSphereHalfSpaceForce>
+		</objects>
+		<groups />
+	</ForceSet>
+</OpenSimDocument>
